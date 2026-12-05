@@ -1,6 +1,6 @@
 # Word list preview
 
-Generated from JMdict dated 2026-11-16. Do not edit: fix words through `overrides.json` and rebuild.
+Generated from JMdict dated 2026-11-30. Do not edit: fix words through `overrides.json` and rebuild.
 
 1291 words. Each section lists the words that become readable once that row of kana has been learned.
 
@@ -1336,7 +1336,7 @@ A `?` after the meanings marks a word whose meanings were taken from the first s
 | # | Reading | Written | Meanings | Type | Level |
 |---|---|---|---|---|---|
 | 583 | きって | 切手 | postage stamp | noun | N5 |
-| 584 | きっぷ | 切符 | ticket | noun | N5 |
+| 584 | きっぷ | 切符 | ticket ? | noun | N5 |
 | 585 | ざっし | 雑誌 | magazine | noun | N5 |
 | 586 | みっか | 三日 | three days | noun | N5 |
 | 587 | みっつ | 三つ | three | other | N5 |
